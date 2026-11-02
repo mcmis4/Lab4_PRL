@@ -1,0 +1,50 @@
+[
+    {
+        "round": 0,
+        "tiebreak": false,
+        "cards": {
+            "Player 1": {
+                "code": "3H",
+                "value": 3,
+                "image": "https://deckofcardsapi.com/static/img/3H.png"
+            },
+            "Player 2": {
+                "code": "2C",
+                "value": 2,
+                "image": "https://deckofcardsapi.com/static/img/2C.png"
+            }
+        },
+        "winners": [
+            "Player 1"
+        ]
+    },
+    {
+        "round": 0,
+        "tiebreak": false,
+        "cards": {
+            "Player 1": {
+                "code": "7D",
+                "value": 7,
+                "image": "https://deckofcardsapi.com/static/img/7D.png"
+            },
+            "Player 2": {
+                "code": "0H",
+                "value": 10,
+                "image": "https://deckofcardsapi.com/static/img/0H.png"
+            },
+            "Player 3": {
+                "code": "2D",
+                "value": 2,
+                "image": "https://deckofcardsapi.com/static/img/2D.png"
+            },
+            "Player 4": {
+                "code": "9H",
+                "value": 9,
+                "image": "https://deckofcardsapi.com/static/img/9H.png"
+            }
+        },
+        "winners": [
+            "Player 2"
+        ]
+    }
+]

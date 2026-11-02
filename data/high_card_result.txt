@@ -1,0 +1,8 @@
+Final winner: Player 2
+
+Round 1:
+  Player 1: 7D (value=7)
+  Player 2: 0H (value=10)
+  Player 3: 2D (value=2)
+  Player 4: 9H (value=9)
+  Winner(s): Player 2
