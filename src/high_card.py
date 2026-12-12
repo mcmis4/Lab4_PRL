@@ -25,7 +25,7 @@ class Config:
 
     @property
     def log_file(self) -> Path:
-        return self.base_dir / "logs" / "lab_4.log"
+        return self.base_dir / "logs" / "lab4.log"
 
     def ensure_dirs(self) -> None:
         self.data_dir.mkdir(parents=True, exist_ok=True)

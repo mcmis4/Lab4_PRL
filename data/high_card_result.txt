@@ -1,8 +1,30 @@
-Final winner: Player 2
+Final winner: Player 5
 
 Round 1:
-  Player 1: 7D (value=7)
-  Player 2: 0H (value=10)
-  Player 3: 2D (value=2)
-  Player 4: 9H (value=9)
-  Winner(s): Player 2
+  Player 1: JD (value=11)
+  Player 2: JC (value=11)
+  Player 3: 8C (value=8)
+  Player 4: 8D (value=8)
+  Player 5: KC (value=13)
+  Player 6: 0S (value=10)
+  Player 7: 6C (value=6)
+  Player 8: 2H (value=2)
+  Player 9: 2C (value=2)
+  Player 10: 9S (value=9)
+  Player 11: 7C (value=7)
+  Player 12: JS (value=11)
+  Player 13: 5D (value=5)
+  Player 14: 0H (value=10)
+  Player 15: KD (value=13)
+  Player 16: QD (value=12)
+  Player 17: 5C (value=5)
+  Player 18: KS (value=13)
+  Player 19: QH (value=12)
+  Player 20: 6S (value=6)
+  Winner(s): Player 5, Player 15, Player 18
+
+Tie-break 2:
+  Player 5: KH (value=13)
+  Player 15: QC (value=12)
+  Player 18: 4H (value=4)
+  Winner(s): Player 5
