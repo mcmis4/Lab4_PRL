@@ -1,0 +1,244 @@
+[
+    {
+        "round": 0,
+        "tiebreak": false,
+        "cards": {
+            "Player 1": {
+                "code": "3H",
+                "value": 3,
+                "image": "https://deckofcardsapi.com/static/img/3H.png"
+            },
+            "Player 2": {
+                "code": "2C",
+                "value": 2,
+                "image": "https://deckofcardsapi.com/static/img/2C.png"
+            }
+        },
+        "winners": [
+            "Player 1"
+        ]
+    },
+    {
+        "round": 0,
+        "tiebreak": false,
+        "cards": {
+            "Player 1": {
+                "code": "7D",
+                "value": 7,
+                "image": "https://deckofcardsapi.com/static/img/7D.png"
+            },
+            "Player 2": {
+                "code": "0H",
+                "value": 10,
+                "image": "https://deckofcardsapi.com/static/img/0H.png"
+            },
+            "Player 3": {
+                "code": "2D",
+                "value": 2,
+                "image": "https://deckofcardsapi.com/static/img/2D.png"
+            },
+            "Player 4": {
+                "code": "9H",
+                "value": 9,
+                "image": "https://deckofcardsapi.com/static/img/9H.png"
+            }
+        },
+        "winners": [
+            "Player 2"
+        ]
+    },
+    {
+        "round": 0,
+        "tiebreak": false,
+        "cards": {
+            "Player 1": {
+                "code": "5D",
+                "value": 5,
+                "image": "https://deckofcardsapi.com/static/img/5D.png"
+            },
+            "Player 2": {
+                "code": "JD",
+                "value": 11,
+                "image": "https://deckofcardsapi.com/static/img/JD.png"
+            },
+            "Player 3": {
+                "code": "3C",
+                "value": 3,
+                "image": "https://deckofcardsapi.com/static/img/3C.png"
+            },
+            "Player 4": {
+                "code": "KH",
+                "value": 13,
+                "image": "https://deckofcardsapi.com/static/img/KH.png"
+            },
+            "Player 5": {
+                "code": "7S",
+                "value": 7,
+                "image": "https://deckofcardsapi.com/static/img/7S.png"
+            },
+            "Player 6": {
+                "code": "7H",
+                "value": 7,
+                "image": "https://deckofcardsapi.com/static/img/7H.png"
+            },
+            "Player 7": {
+                "code": "0C",
+                "value": 10,
+                "image": "https://deckofcardsapi.com/static/img/0C.png"
+            },
+            "Player 8": {
+                "code": "AS",
+                "value": 14,
+                "image": "https://deckofcardsapi.com/static/img/AS.png"
+            },
+            "Player 9": {
+                "code": "3H",
+                "value": 3,
+                "image": "https://deckofcardsapi.com/static/img/3H.png"
+            },
+            "Player 10": {
+                "code": "3D",
+                "value": 3,
+                "image": "https://deckofcardsapi.com/static/img/3D.png"
+            }
+        },
+        "winners": [
+            "Player 8"
+        ]
+    },
+    {
+        "round": 0,
+        "tiebreak": false,
+        "cards": {
+            "Player 1": {
+                "code": "JD",
+                "value": 11,
+                "image": "https://deckofcardsapi.com/static/img/JD.png"
+            },
+            "Player 2": {
+                "code": "JC",
+                "value": 11,
+                "image": "https://deckofcardsapi.com/static/img/JC.png"
+            },
+            "Player 3": {
+                "code": "8C",
+                "value": 8,
+                "image": "https://deckofcardsapi.com/static/img/8C.png"
+            },
+            "Player 4": {
+                "code": "8D",
+                "value": 8,
+                "image": "https://deckofcardsapi.com/static/img/8D.png"
+            },
+            "Player 5": {
+                "code": "KC",
+                "value": 13,
+                "image": "https://deckofcardsapi.com/static/img/KC.png"
+            },
+            "Player 6": {
+                "code": "0S",
+                "value": 10,
+                "image": "https://deckofcardsapi.com/static/img/0S.png"
+            },
+            "Player 7": {
+                "code": "6C",
+                "value": 6,
+                "image": "https://deckofcardsapi.com/static/img/6C.png"
+            },
+            "Player 8": {
+                "code": "2H",
+                "value": 2,
+                "image": "https://deckofcardsapi.com/static/img/2H.png"
+            },
+            "Player 9": {
+                "code": "2C",
+                "value": 2,
+                "image": "https://deckofcardsapi.com/static/img/2C.png"
+            },
+            "Player 10": {
+                "code": "9S",
+                "value": 9,
+                "image": "https://deckofcardsapi.com/static/img/9S.png"
+            },
+            "Player 11": {
+                "code": "7C",
+                "value": 7,
+                "image": "https://deckofcardsapi.com/static/img/7C.png"
+            },
+            "Player 12": {
+                "code": "JS",
+                "value": 11,
+                "image": "https://deckofcardsapi.com/static/img/JS.png"
+            },
+            "Player 13": {
+                "code": "5D",
+                "value": 5,
+                "image": "https://deckofcardsapi.com/static/img/5D.png"
+            },
+            "Player 14": {
+                "code": "0H",
+                "value": 10,
+                "image": "https://deckofcardsapi.com/static/img/0H.png"
+            },
+            "Player 15": {
+                "code": "KD",
+                "value": 13,
+                "image": "https://deckofcardsapi.com/static/img/KD.png"
+            },
+            "Player 16": {
+                "code": "QD",
+                "value": 12,
+                "image": "https://deckofcardsapi.com/static/img/QD.png"
+            },
+            "Player 17": {
+                "code": "5C",
+                "value": 5,
+                "image": "https://deckofcardsapi.com/static/img/5C.png"
+            },
+            "Player 18": {
+                "code": "KS",
+                "value": 13,
+                "image": "https://deckofcardsapi.com/static/img/KS.png"
+            },
+            "Player 19": {
+                "code": "QH",
+                "value": 12,
+                "image": "https://deckofcardsapi.com/static/img/QH.png"
+            },
+            "Player 20": {
+                "code": "6S",
+                "value": 6,
+                "image": "https://deckofcardsapi.com/static/img/6S.png"
+            }
+        },
+        "winners": [
+            "Player 5",
+            "Player 15",
+            "Player 18"
+        ]
+    },
+    {
+        "round": 1,
+        "tiebreak": true,
+        "cards": {
+            "Player 5": {
+                "code": "KH",
+                "value": 13,
+                "image": "https://deckofcardsapi.com/static/img/KH.png"
+            },
+            "Player 15": {
+                "code": "QC",
+                "value": 12,
+                "image": "https://deckofcardsapi.com/static/img/QC.png"
+            },
+            "Player 18": {
+                "code": "4H",
+                "value": 4,
+                "image": "https://deckofcardsapi.com/static/img/4H.png"
+            }
+        },
+        "winners": [
+            "Player 5"
+        ]
+    }
+]
